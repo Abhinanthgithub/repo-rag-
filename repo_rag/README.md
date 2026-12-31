@@ -5,7 +5,7 @@ A 100% local Retrieval-Augmented Generation (RAG) tool built with **Python**, **
 ## Features
 - **Multi-Source Indexing:** Separates Git commits, docs, and source code with metadata tagging.
 - **Metadata Filtering:** Prefix queries with `/commit`, `/doc`, or `/code` to narrow retrieval.
-- **Fully Local & Private:** Uses Ollama (`nomic-embed-text` + `qwen2.5-coder:7b`) with zero cloud API calls.
+- **Fully Local & Private:** Uses Ollama (`nomic-embed-text` + `qwen2.:7b`) with zero cloud API calls.
 - **Grounded Citations:** Strictly instructs the LLM to cite exact commit hashes and file paths.
 
 ## Tech Stack
