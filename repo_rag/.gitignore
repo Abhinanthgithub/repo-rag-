@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+.venv/
+
+# Local vector database & generated state
+chroma_repo_db/
+state.json
+
+# Environment variables & secrets
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
